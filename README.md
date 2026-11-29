@@ -183,5 +183,6 @@ sponsorships. If gambling stops feeling fun, [GambleAware](https://www.gambleawa
 
 ## Licence / ownership
 
-© 2026 Strictlane/Markku Hihnala. All rights reserved. This is a personal
-project; it isn't accepting external contributions.
+© 2026 Strictlane/Markku Hihnala. All rights reserved. The repository is
+public for review only and isn't accepting external contributions. See
+[`LICENSE`](LICENSE).
