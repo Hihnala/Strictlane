@@ -29,8 +29,9 @@ import { CountUp } from "@/components/motion/CountUp";
  *
  *  Three hero states, derived at build time (the site rebuilds on push), in priority order:
  *    open      a promoted round is live (no results yet) → sealed coupon hero + coupon list + last round
- *    upcoming  next weekend's draft is on main, no forecasts yet → unmarked coupon hero with
- *              countdown + last round + the season's last six coupons
+ *    upcoming  the next coupon's draft is on main, no forecasts yet → unmarked coupon hero with
+ *              countdown + last round + the season's last six coupons. Also wins over an
+ *              open round whose matches have all kicked off (results not synced yet)
  *    between   neither → settled hero with countdown + the season's last six coupons */
 
 function slipRows(r: RoundSummary, teams: Map<string, Team>): SlipRow[] {
@@ -63,8 +64,16 @@ export async function renderHome(locale: Locale) {
   const fi = locale === "fi";
   const season = await currentSeason();
   const teams = await getTeams();
-  const open = await openRound();
-  const upcoming = open ? null : await upcomingDraft();
+  // The coupon a reader can still act on comes first. Once every match of the
+  // open round has kicked off, that round is only waiting for results, so a
+  // newer draft still open for betting takes over. Without this a midweek
+  // coupon stays hidden until the weekend's results are synced — usually after
+  // it has closed. Evaluated at build time, like the rest of this page.
+  const live = await openRound();
+  const draft = await upcomingDraft();
+  const liveDone = !!live && live.located.every((l) => Date.parse(l.match.kickoff) <= Date.now());
+  const upcoming = draft && (!live || (liveDone && draft.id > live.id)) ? draft : null;
+  const open = upcoming ? null : live;
   const last = await latestSettledRound();
 
   const cards = await Promise.all(
@@ -139,8 +148,13 @@ export async function renderHome(locale: Locale) {
     const firstKickoff = upcoming.fixtures.map((f) => f.match?.kickoff).filter((x): x is string => !!x).sort()[0];
     const kickoffAt = Date.parse(firstKickoff ?? close ?? zonedInstant(upcoming.id, 15, 0, "Europe/London").toISOString());
     const publishedAt = draft.veikkaus?.capturedAt ? Date.parse(draft.veikkaus.capturedAt) : Date.now();
-    const fri = addDays(upcoming.id, -1);
-    const forecastAt = zonedInstant(fri, 19, 0, "Europe/Helsinki").getTime();
+    // Weekend coupon: forecasts Friday evening, once football-data has the
+    // weekend's odds. Midweek coupon: on the day, after its midweek upload.
+    const couponDow = new Date(`${upcoming.id}T12:00:00Z`).getUTCDay();
+    const weekend = couponDow === 6 || couponDow === 0;
+    const forecastDay = weekend ? addDays(upcoming.id, -1) : upcoming.id;
+    const forecastAt = zonedInstant(forecastDay, weekend ? 19 : 18, 0, "Europe/Helsinki").getTime();
+    const forecastDow = new Date(`${forecastDay}T12:00:00Z`).getUTCDay();
 
     upcomingHero = (
       <section className="hero">
@@ -149,7 +163,7 @@ export async function renderHome(locale: Locale) {
             <span className="eyebrow-pill"><span className="dot ring" />{t.eyebrowUpcoming(fmtDay(upcoming.id, locale))}</span>
           </Rise>
           <Rise i={1} as="h1">{t.h1Upcoming}</Rise>
-          <Rise i={2} as="p" className="hero-sub">{t.subUpcoming}</Rise>
+          <Rise i={2} as="p" className="hero-sub">{t.subUpcoming(upcoming.fixtures.length, forecastDow, couponDow)}</Rise>
           <Rise i={3}>
             <HeroTimeline
               buildNow={Date.now()}
@@ -158,7 +172,7 @@ export async function renderHome(locale: Locale) {
               kickoffAt={kickoffAt}
               steps={[
                 { label: t.stepOut, date: fmtDay(new Date(publishedAt), locale), at: publishedAt },
-                { label: t.stepForecasts, date: fmtDay(fri, locale), at: forecastAt },
+                { label: t.stepForecasts, date: fmtDay(forecastDay, locale), at: forecastAt },
                 { label: t.stepSealed, date: fmtDay(new Date(kickoffAt), locale), at: kickoffAt },
               ]}
               labels={{
@@ -180,7 +194,7 @@ export async function renderHome(locale: Locale) {
             }))}
             seal={{
               variant: "upcoming",
-              label: t.upcomingLine,
+              label: t.upcomingLine(forecastDow, couponDow),
               value: close ? t.upcomingClose(fmtDay(close, locale), fmtTime(close, locale)) : "",
             }}
           />
@@ -320,7 +334,7 @@ export async function renderHome(locale: Locale) {
               {open.round.system
                 ? dict.home.system(open.round.system.type, open.round.system.singles, open.round.system.doubles, open.round.system.rows)
                 : dict.home.singleRow}
-              {openOutlook ? dict.home.expectedOf13(fmtDec(openOutlook.expectedCovered, 1, locale)) : ""}
+              {openOutlook ? dict.home.expectedOf(fmtDec(openOutlook.expectedCovered, 1, locale), open.total) : ""}
             </p>
           </Reveal>
           <Reveal>

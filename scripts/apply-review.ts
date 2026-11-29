@@ -14,7 +14,7 @@
  *
  * It refuses, writing nothing, when the edit can't be a valid coupon: an
  * unreadable cell, probabilities that don't sum to 100, a system that no
- * longer matches the coupon's (5 singles, 8 doubles). A match whose kickoff
+ * longer matches the coupon's (8+0: eight doubles, the rest singles). A match whose kickoff
  * has passed is never changed — that row is refused and the rest applied, and
  * the table keeps disagreeing with the files until the row is put back.
  *
@@ -140,11 +140,11 @@ async function roundIds(round: string, fromMarker: (string | null)[] | null): Pr
   return null;
 }
 
-/** The system the coupon was promoted with; 5 + 8 before it has been. */
-async function roundSystem(round: string) {
+/** The system the coupon was promoted with; before it has been, 8+0 on its size (5 + 8 on 13, 2 + 8 on 10). */
+async function roundSystem(round: string, size: number) {
   const file = path.join(DATA, "rounds", `${round}.json`);
   const s = existsSync(file) ? JSON.parse(await readFile(file, "utf8")).system : null;
-  return { singles: s?.singles ?? 5, doubles: s?.doubles ?? 8, triples: s?.triples ?? 0 };
+  return { singles: s?.singles ?? size - 8, doubles: s?.doubles ?? 8, triples: s?.triples ?? 0 };
 }
 
 const fmt = (p: Probs) => SIGNS.map((s) => p[s]).join(" / ");
@@ -263,7 +263,7 @@ export async function run(o: { body: string; at: string | null; check: boolean; 
   }
 
   // The coupon's system must survive the edit.
-  const target = await roundSystem(round);
+  const target = await roundSystem(round, ids.length);
   const marksNow = ids.map((id) => {
     if (!id) return null;
     const ch = ok.find((c) => c.id === id);

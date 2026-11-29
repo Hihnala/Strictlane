@@ -17,7 +17,9 @@
  *          weekend's prices collected on Friday afternoon. Each of BOOKS is
  *          stripped of its margin by the power method, the books are averaged
  *          equally, and the result is rounded to whole percentages.
- *   marks  the 8+0 house rule, covering as many results as possible — see
+ *   marks  the 8+0 house rule (eight doubles, the rest singles: five on the
+ *          13-match Saturday coupon, two on the 10-match midweek one),
+ *          covering as many results as possible — see
  *          pickMarks() in scripts/lib/odds.ts. The pool doesn't steer them.
  *   pool   that popularity, re-read at run time: by Saturday the copy in a
  *          draft fetched midweek is days old.
@@ -58,8 +60,8 @@ const BOOKS = [
   { code: "BW", name: "bwin" },
 ];
 
-/** validate.ts holds every 13-match coupon to 8+0: five singles, eight doubles. */
-const SINGLES = 5;
+/** validate.ts holds every coupon to 8+0: eight doubles, no triples, the rest singles. */
+const DOUBLES = 8;
 
 const args = process.argv.slice(2);
 const opt = (name: string) => {
@@ -343,7 +345,7 @@ function report(o: {
     "",
     "Probs are the books' margin-free average, rounded; a kept row shows the forecast already on file. " +
       "Value is market ÷ pool: above 1 the crowd underplays the sign. It is shown for reference and doesn't steer the marks. " +
-      "Doubles pair the favourite with the second most likely sign; singles go to the five safest favourites.",
+      `Doubles pair the favourite with the second most likely sign; singles go to the ${lines.length - DOUBLES} safest favourites.`,
     ""
   );
 
@@ -353,7 +355,7 @@ function report(o: {
   out.push(
     "### Before merging",
     "",
-    "- These are suggestions. To change one, **edit this comment**: change the Marks (or Probs) in the table above and save, keeping 5 singles and 8 doubles. " +
+    `- These are suggestions. To change one, **edit this comment**: change the Marks (or Probs) in the table above and save, keeping ${lines.length - DOUBLES} singles and ${DOUBLES} doubles. ` +
       "The Review table workflow writes your edit into the matchweek files, timestamped with the edit, and replies here.",
     "- **Wait for its ✅ reply before merging.** The *Review table* check stays red while the table and the files disagree.",
     "- Editing the matchweek files directly still works; then leave this table alone and set each changed `capturedAt` yourself, before kickoff.",
@@ -517,7 +519,7 @@ async function main() {
     throw new Abort(
       `None of the coupon's matches are in ${csv.source}` +
         `${csv.lastModified ? ` (uploaded ${stamp(csv.lastModified)})` : ""}. football-data uploads weekend ` +
-        `odds on Friday afternoon — run this again once it has. Nothing written.`
+        `odds on Friday afternoon and midweek odds on the day — run this again once it has. Nothing written.`
     );
   }
 
@@ -529,7 +531,7 @@ async function main() {
       const total = q ? q[0] + q[1] + q[2] : 0;
       return { p: line.p!, q: q && total > 0 ? (q.map((x) => x / total) as Triple) : null };
     }),
-    SINGLES - keptSingles
+    draft.fixtures.length - DOUBLES - keptSingles
   );
   fresh.forEach(({ line }, i) => Object.assign(line, { marks: picks[i].marks, value: line.pool ? picks[i].value : null }));
 
