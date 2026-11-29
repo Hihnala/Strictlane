@@ -277,9 +277,9 @@ function resolveSide(s: Side, teams: TeamIndex): { team: Team | null; conflict: 
 /* ---------------------------------------------------------------- draws --- */
 
 /**
- * The one draw type this site models. PRODUCT.md defines a round as a 13-match
+ * The draw types this site models. PRODUCT.md defines a round as a 13-match
  * coupon across the Premier League, Championship and League One; Lauantaivakio
- * is the only draw that is one.
+ * is the weekly one. The midweek Valioliiga-Vakio below is the only other.
  *
  * A whitelist, not a blacklist, on purpose. The previous test —
  * `includes("vakio") && !includes("futis")` — let through anything Veikkaus
@@ -295,8 +295,23 @@ function resolveSide(s: Side, teams: TeamIndex): { team: Team | null; conflict: 
  */
 const LAUANTAIVAKIO = /^(?:\d{1,2}[.:]\d{2}\s+)?Lauantaivakio$/i;
 
+/**
+ * The midweek Premier League coupon: ten matches, closing just before the
+ * round's first kickoff and settled when its last match ends, which can be two
+ * days later. Veikkaus brands it "Valioliiga-Vakio", not "Tiistaivakio" — first
+ * captured for Tuesday 1 Dec 2026, draw 56848. Same reasoning as above: an
+ * exact name with an optional time prefix, never a substring test.
+ *
+ * Its round id is still the closeTime date, so a coupon spanning Tue–Thu files
+ * under the Tuesday. Its system is 8+0 like Saturday's — eight doubles, the
+ * rest singles (two on ten matches); see validate.ts.
+ */
+const VALIOLIIGA_VAKIO = /^(?:\d{1,2}[.:]\d{2}\s+)?Valioliiga-Vakio$/i;
+
+const TARGETS = [LAUANTAIVAKIO, VALIOLIIGA_VAKIO];
+
 const isTarget = (d: RawDraw) =>
-  [d.brandName, d.name].some((v) => LAUANTAIVAKIO.test((v ?? "").trim()));
+  [d.brandName, d.name].some((v) => TARGETS.some((re) => re.test((v ?? "").trim())));
 
 /**
  * The round id is the date the coupon is PLAYED, not the date it was captured.
@@ -462,9 +477,9 @@ async function main() {
     // the endpoint changed — and the coupon is unrecoverable once it closes.
     // Fail red on Thursday, while there are still two days to fetch by hand.
     log(
-      `No Lauantaivakio draw in the response.\n` +
+      `No Lauantaivakio or Valioliiga-Vakio draw in the response.\n` +
         `  Saw: ${allDraws.map(drawLabel).join(", ") || "(nothing)"}\n` +
-        `  Check those names against LAUANTAIVAKIO, or capture the coupon manually.\n`
+        `  Check those names against TARGETS, or capture the coupon manually.\n`
     );
     process.exitCode = 1;
     return;

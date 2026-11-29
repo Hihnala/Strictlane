@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-01",
+  "name": "Valioliiga-Vakio",
+  "sourceUrl": "https://www.veikkaus.fi/fi/vedonlyonti/vakio?kohde=a_56848",
+  "veikkaus": {
+    "drawId": "56848",
+    "listIndex": "7",
+    "closeTime": "2026-12-01T19:58:00.000Z",
+    "capturedAt": "2026-11-29T11:04:39.179Z"
+  },
+  "fixtures": [
+    {
+      "eventId": 0,
+      "eventRef": "104918646",
+      "homeRaw": "Coventry C",
+      "awayRaw": "Ipswich T",
+      "home": "coventry",
+      "away": "ipswich",
+      "poolPopularity": {
+        "1": 36.02,
+        "2": 34.43,
+        "X": 29.55
+      }
+    },
+    {
+      "eventId": 1,
+      "eventRef": "104918631",
+      "homeRaw": "Manchester C",
+      "awayRaw": "Leeds U",
+      "home": "man-city",
+      "away": "leeds",
+      "poolPopularity": {
+        "1": 76.74,
+        "2": 9.01,
+        "X": 14.26
+      }
+    },
+    {
+      "eventId": 2,
+      "eventRef": "104918634",
+      "homeRaw": "Liverpool",
+      "awayRaw": "Sunderland",
+      "home": "liverpool",
+      "away": "sunderland",
+      "poolPopularity": {
+        "1": 92.03,
+        "2": 3.8,
+        "X": 4.17
+      }
+    },
+    {
+      "eventId": 3,
+      "eventRef": "104918649",
+      "homeRaw": "Chelsea",
+      "awayRaw": "Crystal P",
+      "home": "chelsea",
+      "away": "crystal-palace",
+      "poolPopularity": {
+        "1": 86.07,
+        "2": 5.3,
+        "X": 8.63
+      }
+    },
+    {
+      "eventId": 4,
+      "eventRef": "104918640",
+      "homeRaw": "Hull",
+      "awayRaw": "Nottingham",
+      "home": "hull",
+      "away": "nottingham-forest",
+      "poolPopularity": {
+        "1": 35.27,
+        "2": 41.37,
+        "X": 23.36
+      }
+    },
+    {
+      "eventId": 5,
+      "eventRef": "104918651",
+      "homeRaw": "Brentford",
+      "awayRaw": "Arsenal",
+      "home": "brentford",
+      "away": "arsenal",
+      "poolPopularity": {
+        "1": 12.76,
+        "2": 68.39,
+        "X": 18.86
+      }
+    },
+    {
+      "eventId": 6,
+      "eventRef": "104918654",
+      "homeRaw": "Bournemouth",
+      "awayRaw": "Brighton",
+      "home": "bournemouth",
+      "away": "brighton",
+      "poolPopularity": {
+        "1": 25.09,
+        "2": 43.06,
+        "X": 31.85
+      }
+    },
+    {
+      "eventId": 7,
+      "eventRef": "104918652",
+      "homeRaw": "Newcastle U",
+      "awayRaw": "Manchester U",
+      "home": "newcastle",
+      "away": "man-united",
+      "poolPopularity": {
+        "1": 49.44,
+        "2": 18.06,
+        "X": 32.5
+      }
+    },
+    {
+      "eventId": 8,
+      "eventRef": "104918656",
+      "homeRaw": "Aston Villa",
+      "awayRaw": "Everton",
+      "home": "aston-villa",
+      "away": "everton",
+      "poolPopularity": {
+        "1": 77.2,
+        "2": 7.88,
+        "X": 14.92
+      }
+    },
+    {
+      "eventId": 9,
+      "eventRef": "104918648",
+      "homeRaw": "Tottenham",
+      "awayRaw": "Fulham",
+      "home": "tottenham",
+      "away": "fulham",
+      "poolPopularity": {
+        "1": 63.32,
+        "2": 8.91,
+        "X": 27.77
+      }
+    }
+  ],
+  "matchIds": []
+}

@@ -3,7 +3,9 @@ name: Fetch odds
 # Stage 2 of three, automated: pre-fills the coupon's forecasts from bookmaker
 # odds, so what's left by hand is review rather than transcription. Run it on
 # Saturday morning — football-data.co.uk uploads the weekend's odds on Friday
-# afternoon, and the coupon closes just before the first kickoff.
+# afternoon, and the coupon closes just before the first kickoff. For the
+# midweek Valioliiga-Vakio, run it on the coupon's day (round = that date), once
+# football-data has the midweek odds and before the evening close.
 #
 #   1. Finds this round's draft: on an open coupon PR, or already merged to main
 #      (the usual case — the draft PR is merged midweek so the home page can
@@ -12,7 +14,7 @@ name: Fetch odds
 #      fetch-vakio.yml would.
 #   2. scripts/fetch-odds.ts writes a forecast and pool popularity onto every
 #      coupon match that has no forecast yet.
-#   3. scripts/promote-round.ts builds data/rounds/{id}.json once all 13 have one.
+#   3. scripts/promote-round.ts builds data/rounds/{id}.json once every match has one.
 #   4. Validates, commits to the PR branch, and comments the review table.
 #
 # It never merges: the forecasts are suggestions until you have reviewed them.
@@ -102,7 +104,7 @@ jobs:
         run: |
           npx tsx scripts/fetch-vakio.ts
           if [ ! -f "data/rounds/drafts/$ROUND.json" ]; then
-            echo "::error::No open Lauantaivakio coupon plays on $ROUND — check the round date."
+            echo "::error::No open Lauantaivakio or Valioliiga-Vakio coupon plays on $ROUND — check the round date."
             exit 1
           fi
           npm run validate
@@ -131,7 +133,8 @@ jobs:
           To finish:
 
           1. Change any `marks` or `probs` you disagree with by **editing the review
-             comment's table** and saving, keeping 5 singles and 8 doubles. The
+             comment's table** and saving, keeping the 8+0 shape (8 doubles; 5 singles
+             on a 13-match coupon, 2 on a 10-match one). The
              Review table workflow writes it into the matchweek files and replies;
              wait for its ✅ before merging.
           2. Fill in anything the comment lists under "Needs a human", then
@@ -214,7 +217,8 @@ jobs:
           To finish:
 
           1. Change any `marks` or `probs` you disagree with by **editing the review
-             comment's table** and saving, keeping 5 singles and 8 doubles. The
+             comment's table** and saving, keeping the 8+0 shape (8 doubles; 5 singles
+             on a 13-match coupon, 2 on a 10-match one). The
              Review table workflow writes it into the matchweek files and replies;
              wait for its ✅ before merging.
           2. Fill in anything the comment lists under "Needs a human", then

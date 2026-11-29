@@ -125,7 +125,16 @@ updating three redirects in `next.config.mjs` and flipping `status` in
   fetcher whitelists the Saturday coupon by name rather than excluding
   known-bad ones, so a new draw type is skipped by default instead of
   breaking the run. Widening this later is a deliberate product decision,
-  not a config tweak: a non-13-match coupon has no 8+0 shape.
+  not a config tweak.
+- **Widened 29 Nov 2026: the midweek Premier League coupon is in scope too.**
+  Veikkaus sells it as **Valioliiga-Vakio** (not "Tiistaivakio"): ten
+  Premier League matches, closing just before the round's first kickoff
+  (Tuesday 1 Dec 2026, 21:58 Finnish time, for draw 56848) and settled when
+  the last match ends, which can be Thursday. The round id is the closing
+  date, as for Saturday. It is played **8+0** like the Saturday coupon —
+  eight doubles, no triples, the rest singles: two singles on ten matches,
+  256 rows, the same stake. The fetcher whitelists it by exact name
+  alongside Lauantaivakio; every other draw stays out.
 - The API also exposes pool popularity (how the pari-mutuel pool split
   across 1/X/2 per match) — a different quantity from our own forecast
   probability, since Vakio payout depends on how many others picked the
@@ -136,8 +145,8 @@ updating three redirects in `next.config.mjs` and flipping `status` in
   writes a suggested forecast onto the coupon PR: probabilities from
   margin-stripped bookmaker odds (football-data.co.uk's Friday prices from
   Betfair Exchange, Bet365, Paddy Power, Sky Bet and bwin; power method,
-  averaged) and marks from the 8+0 coverage rule: singles on the five safest
-  favourites, doubles on the favourite and the second most likely sign. Pool
+  averaged) and marks from the 8+0 coverage rule: singles on the five (two
+  on a midweek coupon) safest favourites, doubles on the favourite and the second most likely sign. Pool
   popularity is recorded for the reviews but steers nothing. The final
   probabilities and marks are reviewed, adjusted where needed, and merged
   by hand before kickoff.

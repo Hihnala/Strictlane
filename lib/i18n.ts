@@ -65,7 +65,7 @@ export interface Dictionary {
     thisWeeksCoupon: string;
     singleRow: string;
     system: (type: string, singles: number, doubles: number, rows: number) => string;
-    expectedOf13: (n: string) => string;
+    expectedOf: (n: string, total: number) => string;
     lastRound: string;
     noRoundsYet: string;
     byLeague: string;
@@ -103,8 +103,9 @@ export interface Dictionary {
     roundsSettled: string;
     eyebrowUpcoming: (date: string) => string;
     h1Upcoming: string;
-    subUpcoming: string;
-    upcomingLine: string;
+    /** count = coupon size; forecastDow / kickoffDow = 0 (Sun) … 6 (Sat), equal for a midweek coupon forecast on the day */
+    subUpcoming: (count: number, forecastDow: number, kickoffDow: number) => string;
+    upcomingLine: (forecastDow: number, kickoffDow: number) => string;
     upcomingClose: (day: string, time: string) => string;
     stepOut: string;
     stepForecasts: string;
@@ -219,6 +220,16 @@ export interface Dictionary {
   };
 }
 
+
+/* Day and count words for the upcoming-coupon copy, indexed 0 = Sunday. Finnish
+ * needs two cases: essive for "on Friday" (perjantaina), genitive for "Saturday's"
+ * (lauantain). Only the coupon sizes Veikkaus actually sells are spelled out. */
+const EN_DAY = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+const FI_DAY_ESS = ["sunnuntaina", "maanantaina", "tiistaina", "keskiviikkona", "torstaina", "perjantaina", "lauantaina"];
+const FI_DAY_GEN = ["sunnuntain", "maanantain", "tiistain", "keskiviikon", "torstain", "perjantain", "lauantain"];
+const EN_COUNT: Record<number, string> = { 10: "Ten", 12: "Twelve", 13: "Thirteen" };
+const FI_COUNT: Record<number, string> = { 10: "Kymmenen", 12: "Kaksitoista", 13: "Kolmetoista" };
+
 const en: Dictionary = {
   meta: {
     description:
@@ -275,7 +286,7 @@ const en: Dictionary = {
     singleRow: "Single row",
     system: (type, singles, doubles, rows) =>
       `${type} · ${singles} singles, ${doubles} doubles · ${rows} rows`,
-    expectedOf13: (n) => ` · ${n} of 13 expected`,
+    expectedOf: (n, total) => ` · ${n} of ${total} expected`,
     lastRound: "Last round",
     noRoundsYet: "No coupon rounds logged yet.",
     byLeague: "By league",
@@ -316,9 +327,12 @@ const en: Dictionary = {
     roundsSettled: "Rounds settled",
     eyebrowUpcoming: (date) => `Next coupon · ${date}`,
     h1Upcoming: "The coupon is out.",
-    subUpcoming:
-      "Thirteen matches, no marks yet. Forecasts are added Friday and sealed before Saturday's kickoff.",
-    upcomingLine: "No marks yet · forecasts Friday",
+    subUpcoming: (n, f, k) =>
+      `${EN_COUNT[n] ?? n} matches, no marks yet. ` +
+      (f === k
+        ? "Forecasts are added on the day and sealed before the first kickoff."
+        : `Forecasts are added ${EN_DAY[f]} and sealed before ${EN_DAY[k]}'s kickoff.`),
+    upcomingLine: (f, k) => `No marks yet · forecasts ${f === k ? "on the day" : EN_DAY[f]}`,
     upcomingClose: (day, time) => `Closes ${day} ${time} UK`,
     stepOut: "Coupon published",
     stepForecasts: "Forecasts",
@@ -549,7 +563,7 @@ const fi: Dictionary = {
     singleRow: "Yksi rivi",
     system: (type, singles, doubles, rows) =>
       `${type} · ${singles} yhtä varmaa, ${doubles} kaksosta · ${rows} riviä`,
-    expectedOf13: (n) => ` · ${n}/13 odotettu`,
+    expectedOf: (n, total) => ` · ${n}/${total} odotettu`,
     lastRound: "Viimeisin kierros",
     noRoundsYet: "Kuponkikierroksia ei ole vielä kirjattu.",
     byLeague: "Sarjoittain",
@@ -590,9 +604,12 @@ const fi: Dictionary = {
     roundsSettled: "Ratkenneet kierrokset",
     eyebrowUpcoming: (date) => `Seuraava kuponki · ${date}`,
     h1Upcoming: "Kuponki on julkaistu.",
-    subUpcoming:
-      "Kolmetoista ottelua, ei vielä merkintöjä. Ennusteet lisätään perjantaina ja lukitaan ennen lauantain avausta.",
-    upcomingLine: "Ei vielä merkintöjä · ennusteet perjantaina",
+    subUpcoming: (n, f, k) =>
+      `${FI_COUNT[n] ?? n} ottelua, ei vielä merkintöjä. ` +
+      (f === k
+        ? "Ennusteet lisätään ottelupäivänä ja lukitaan ennen ensimmäistä avausta."
+        : `Ennusteet lisätään ${FI_DAY_ESS[f]} ja lukitaan ennen ${FI_DAY_GEN[k]} avausta.`),
+    upcomingLine: (f, k) => `Ei vielä merkintöjä · ennusteet ${f === k ? "ottelupäivänä" : FI_DAY_ESS[f]}`,
     upcomingClose: (day, time) => `Sulkeutuu ${day} klo ${time}`,
     stepOut: "Kuponki julkaistu",
     stepForecasts: "Ennusteet",

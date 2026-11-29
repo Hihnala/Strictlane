@@ -31,6 +31,9 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const DATA = path.join(ROOT, "data");
 
 // null = knockout cup: round sizes vary, so no match-count check
+/** The 8 of 8+0: every coupon carries exactly this many doubles and no triples. */
+const DOUBLES = 8;
+
 const TEAMS_PER_LEAGUE: Record<LeagueId, number | null> = {
   "premier-league": 20,
   championship: 24,
@@ -241,17 +244,20 @@ async function main() {
         if (found && !found.m.forecast) err(where, `${id} is in this coupon but has no forecast`);
       }
 
-      // Standing house rule: every coupon is played as 8+0 — five singles,
-      // eight doubles, no triples. Fixed deliberately so that round-to-round
-      // scoring compares like with like; a coupon whose shape moves with the
-      // fixtures makes the season log harder to read, not easier.
+      // Standing house rule: every coupon is played as 8+0 — eight doubles, no
+      // triples, the rest singles: five on the 13-match Lauantaivakio, two on
+      // the 10-match midweek Valioliiga-Vakio (decided 29 Nov 2026), 256 rows
+      // either way. Fixed deliberately so that round-to-round scoring compares
+      // like with like; a coupon whose shape moves with the fixtures makes the
+      // season log harder to read, not easier.
       if (round.system) {
         const { singles: sg, doubles: db, triples: tp } = round.system;
-        if (round.matchIds.length === 13 && (sg !== 5 || db !== 8 || tp !== 0)) {
+        const n = round.matchIds.length;
+        if (n >= DOUBLES && (sg !== n - DOUBLES || db !== DOUBLES || tp !== 0)) {
           err(
             where,
             `system is ${sg} singles / ${db} doubles / ${tp} triples — the standing ` +
-              `rule is 8+0 (5 singles, 8 doubles, 0 triples) on a 13-match coupon`
+              `rule is 8+0 (${n - DOUBLES} singles, ${DOUBLES} doubles, 0 triples) on a ${n}-match coupon`
           );
         }
       }

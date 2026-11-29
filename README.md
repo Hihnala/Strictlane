@@ -112,8 +112,8 @@ drift out of sync with the data that produced it.
    derives the round's system block from the marks, and comments a review
    table on the PR.
 3. Review the suggestions **in the PR comment's table**. To change one, edit
-   the comment: change the Marks (or Probs) cell and save, keeping 5 singles
-   and 8 doubles. The **Review table** workflow
+   the comment: change the Marks (or Probs) cell and save, keeping 8 doubles
+   and the rest singles (5 on Saturday's 13 matches, 2 on the midweek 10). The **Review table** workflow
    (`.github/workflows/review-table.yml`) runs `scripts/apply-review.ts`,
    which writes every changed row into the matchweek files with `capturedAt`
    set to the moment GitHub recorded your edit, refuses any row whose kickoff

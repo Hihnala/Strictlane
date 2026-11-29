@@ -292,10 +292,14 @@ export interface UpcomingCoupon {
 }
 
 /**
- * The newest draft in data/rounds/drafts/ that is newer than every promoted
- * round and still open for betting at build time. Null when the week's
- * coupon hasn't been fetched and merged yet, once it is promoted (the open
- * state takes over), or after its closeTime passes unpromoted.
+ * The soonest-closing draft in data/rounds/drafts/ that is newer than every
+ * promoted round and still open for betting at build time. Null when the
+ * week's coupon hasn't been fetched and merged yet, once it is promoted (the
+ * open state takes over), or after its closeTime passes unpromoted.
+ *
+ * Soonest, not newest: with a midweek coupon, Saturday's draft can be merged
+ * while Tuesday's is still open, and the one closing first is the one to show.
+ * Ids are playing dates, so ascending order is closing order.
  */
 export async function upcomingDraft(): Promise<UpcomingCoupon | null> {
   return memo("upcoming", async () => {
@@ -306,8 +310,7 @@ export async function upcomingDraft(): Promise<UpcomingCoupon | null> {
       .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
       .map((f) => f.replace(/\.json$/, ""))
       .filter((id) => !rounds.includes(id) && (!rounds[0] || id > rounds[0]))
-      .sort()
-      .reverse();
+      .sort();
 
     for (const id of ids) {
       const parsed = Draft.safeParse(JSON.parse(await readFile(path.join(dir, `${id}.json`), "utf8")));
