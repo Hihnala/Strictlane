@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-01",
+  "name": "Valioliiga-Vakio",
+  "sourceUrl": "https://www.veikkaus.fi/fi/vedonlyonti/vakio?kohde=a_56848",
+  "system": {
+    "type": "8+0",
+    "singles": 2,
+    "doubles": 8,
+    "triples": 0,
+    "rows": 256
+  },
+  "matchIds": [
+    "2026-27-e0-13-coventry-ipswich",
+    "2026-27-e0-13-man-city-leeds",
+    "2026-27-e0-13-liverpool-sunderland",
+    "2026-27-e0-13-chelsea-crystal-palace",
+    "2026-27-e0-13-hull-nottingham-forest",
+    "2026-27-e0-13-brentford-arsenal",
+    "2026-27-e0-13-bournemouth-brighton",
+    "2026-27-e0-13-newcastle-man-united",
+    "2026-27-e0-13-aston-villa-everton",
+    "2026-27-e0-13-tottenham-fulham"
+  ]
+}
