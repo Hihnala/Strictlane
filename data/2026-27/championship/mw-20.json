@@ -1,0 +1,142 @@
+{
+  "season": "2026-27",
+  "league": "championship",
+  "matchweek": 20,
+  "matchweekDerived": false,
+  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-01)",
+  "importedAt": "2026-12-01T05:34:56.343Z",
+  "matches": [
+    {
+      "id": "2026-27-e1-20-blackburn-norwich",
+      "home": "blackburn",
+      "away": "norwich",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-millwall-sheffield-united",
+      "home": "millwall",
+      "away": "sheffield-united",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-qpr-wolves",
+      "home": "qpr",
+      "away": "wolves",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-swansea-bolton",
+      "home": "swansea",
+      "away": "bolton",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-west-brom-cardiff",
+      "home": "west-brom",
+      "away": "cardiff",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-wrexham-charlton",
+      "home": "wrexham",
+      "away": "charlton",
+      "kickoff": "2026-12-08T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-birmingham-watford",
+      "home": "birmingham",
+      "away": "watford",
+      "kickoff": "2026-12-08T20:00:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-west-ham-middlesbrough",
+      "home": "west-ham",
+      "away": "middlesbrough",
+      "kickoff": "2026-12-08T20:00:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-derby-bristol-city",
+      "home": "derby",
+      "away": "bristol-city",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-lincoln-stoke",
+      "home": "lincoln",
+      "away": "stoke",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-preston-portsmouth",
+      "home": "preston",
+      "away": "portsmouth",
+      "kickoff": "2026-12-09T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e1-20-southampton-burnley",
+      "home": "southampton",
+      "away": "burnley",
+      "kickoff": "2026-12-09T20:00:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    }
+  ]
+}
