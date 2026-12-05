@@ -137,8 +137,30 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100583",
+        "probs": {
+          "1": 27.09,
+          "2": 49.17,
+          "X": 23.74
+        },
+        "capturedAt": "2026-12-05T08:50:57.255Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-05",
+        "probs": {
+          "1": 34,
+          "2": 41,
+          "X": 25
+        },
+        "marks": [
+          "1",
+          "2"
+        ],
+        "capturedAt": "2026-12-05T08:50:55.919Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e2-15-sheffield-wednesday-plymouth",
