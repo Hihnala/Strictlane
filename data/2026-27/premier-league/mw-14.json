@@ -3,7 +3,7 @@
   "league": "premier-league",
   "matchweek": 14,
   "matchweekDerived": false,
-  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-11-28)",
+  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-07)",
   "importedAt": "2026-11-28T07:49:51.926Z",
   "matches": [
     {
@@ -11,8 +11,15 @@
       "home": "chelsea",
       "away": "liverpool",
       "kickoff": "2026-12-05T12:30:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 0
+      },
       "market": null,
       "pool": null,
       "forecast": null
@@ -22,8 +29,15 @@
       "home": "aston-villa",
       "away": "crystal-palace",
       "kickoff": "2026-12-05T15:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 3
+      },
       "market": null,
       "pool": {
         "source": "veikkaus:sport-popularity",
@@ -54,8 +68,15 @@
       "home": "bournemouth",
       "away": "hull",
       "kickoff": "2026-12-05T15:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 1
+      },
       "market": null,
       "pool": {
         "source": "veikkaus:sport-popularity",
@@ -86,8 +107,15 @@
       "home": "leeds",
       "away": "ipswich",
       "kickoff": "2026-12-05T15:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 0
+      },
       "market": null,
       "pool": {
         "source": "veikkaus:sport-popularity",
@@ -118,8 +146,15 @@
       "home": "man-united",
       "away": "coventry",
       "kickoff": "2026-12-05T15:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 3,
+        "away": 1
+      },
+      "halfTime": {
+        "home": 3,
+        "away": 0
+      },
       "market": null,
       "pool": {
         "source": "veikkaus:sport-popularity",
@@ -150,8 +185,15 @@
       "home": "nottingham-forest",
       "away": "brighton",
       "kickoff": "2026-12-05T17:30:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 0
+      },
       "market": null,
       "pool": {
         "source": "veikkaus:sport-popularity",
@@ -183,8 +225,15 @@
       "home": "brentford",
       "away": "man-city",
       "kickoff": "2026-12-05T20:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 1
+      },
       "market": null,
       "pool": {
         "source": "veikkaus:sport-popularity",
@@ -216,8 +265,15 @@
       "home": "everton",
       "away": "fulham",
       "kickoff": "2026-12-06T14:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 1
+      },
       "market": null,
       "pool": null,
       "forecast": null
@@ -227,8 +283,15 @@
       "home": "newcastle",
       "away": "sunderland",
       "kickoff": "2026-12-06T14:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 1
+      },
       "market": null,
       "pool": null,
       "forecast": null
@@ -238,8 +301,15 @@
       "home": "tottenham",
       "away": "arsenal",
       "kickoff": "2026-12-06T16:30:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 1,
+        "away": 1
+      },
+      "halfTime": {
+        "home": 1,
+        "away": 0
+      },
       "market": null,
       "pool": null,
       "forecast": null
