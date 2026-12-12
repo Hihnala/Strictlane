@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-12",
+  "name": "Lauantaivakio",
+  "sourceUrl": "https://www.veikkaus.fi/fi/vedonlyonti/vakio?kohde=a_100584",
+  "system": {
+    "type": "8+0",
+    "singles": 5,
+    "doubles": 8,
+    "triples": 0,
+    "rows": 256
+  },
+  "matchIds": [
+    "2026-27-e0-15-man-city-chelsea",
+    "2026-27-e0-15-liverpool-leeds",
+    "2026-27-e0-15-fulham-brentford",
+    "2026-27-e0-15-ipswich-newcastle",
+    "2026-27-e1-21-wolves-millwall",
+    "2026-27-e1-21-portsmouth-birmingham",
+    "2026-27-e1-21-cardiff-southampton",
+    "2026-27-e1-21-charlton-swansea",
+    "2026-27-e1-21-blackburn-derby",
+    "2026-27-e1-21-west-ham-bristol-city",
+    "2026-27-e1-21-sheffield-united-burnley",
+    "2026-27-e2-19-huddersfield-leyton-orient",
+    "2026-27-e2-19-luton-wigan"
+  ]
+}
