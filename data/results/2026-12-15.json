@@ -1,0 +1,499 @@
+{
+  "runs": [
+    {
+      "fetchedAt": "2026-12-15T05:39:54.192Z",
+      "sources": [
+        "https://ballprediction.com/epl/results",
+        "https://ballprediction.com/epl/fixtures",
+        "https://ballprediction.com/efl/results",
+        "https://ballprediction.com/efl/fixtures",
+        "https://ballprediction.com/elo/results",
+        "https://ballprediction.com/elo/fixtures"
+      ],
+      "changes": [
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-fulham-brentford",
+          "line": "MW15 Fulham 0–2 Brentford (HT 0–2)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-liverpool-leeds",
+          "line": "MW15 Liverpool 0–0 Leeds United (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-ipswich-newcastle",
+          "line": "MW15 Ipswich Town 0–3 Newcastle United (HT 0–3)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-man-city-chelsea",
+          "line": "MW15 Manchester City 3–3 Chelsea (HT 0–1)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-arsenal-bournemouth",
+          "line": "MW15 Arsenal 4–1 AFC Bournemouth (HT 1–1)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-brighton-everton",
+          "line": "MW15 Brighton & Hove Albion 2–1 Everton (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-sunderland-nottingham-forest",
+          "line": "MW15 Sunderland 2–2 Nottingham Forest (HT 1–1)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-coventry-aston-villa",
+          "line": "MW15 Coventry City 0–6 Aston Villa (HT 0–2)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-crystal-palace-man-united",
+          "line": "MW15 Crystal Palace 2–1 Manchester United (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-15.json",
+          "id": "2026-27-e0-15-hull-tottenham",
+          "line": "MW15 Hull City 2–0 Tottenham Hotspur (HT 2–0)"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-brentford-newcastle",
+          "line": "MW16 Brentford v Newcastle United: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-bournemouth-coventry",
+          "line": "MW16 AFC Bournemouth v Coventry City: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-man-city-hull",
+          "line": "MW16 Manchester City v Hull City: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-leeds-fulham",
+          "line": "MW16 Leeds United v Fulham: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-liverpool-tottenham",
+          "line": "MW16 Liverpool v Tottenham Hotspur: 2026-12-19T17:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-brighton-ipswich",
+          "line": "MW16 Brighton & Hove Albion v Ipswich Town: 2026-12-20T14:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-nottingham-forest-everton",
+          "line": "MW16 Nottingham Forest v Everton: 2026-12-20T14:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-sunderland-crystal-palace",
+          "line": "MW16 Sunderland v Crystal Palace: 2026-12-20T14:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-arsenal-man-united",
+          "line": "MW16 Arsenal v Manchester United: 2026-12-20T16:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-chelsea-aston-villa",
+          "line": "MW16 Chelsea v Aston Villa: 2026-12-21T20:00:00.000Z"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-bolton-wrexham",
+          "line": "MW21 Bolton Wanderers 1–0 Wrexham (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-preston-middlesbrough",
+          "line": "MW21 Preston North End 1–3 Middlesbrough (HT 0–1)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-qpr-watford",
+          "line": "MW21 Queens Park Rangers 3–2 Watford (HT 2–1)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-stoke-west-brom",
+          "line": "MW21 Stoke City 1–0 West Bromwich Albion (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-wolves-millwall",
+          "line": "MW21 Wolverhampton Wanderers 1–1 Millwall (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-cardiff-southampton",
+          "line": "MW21 Cardiff City 4–1 Southampton (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-west-ham-bristol-city",
+          "line": "MW21 West Ham United 2–0 Bristol City (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-sheffield-united-burnley",
+          "line": "MW21 Sheffield United 3–0 Burnley (HT 3–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-blackburn-derby",
+          "line": "MW21 Blackburn Rovers 0–1 Derby County (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-charlton-swansea",
+          "line": "MW21 Charlton Athletic 1–1 Swansea City (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-portsmouth-birmingham",
+          "line": "MW21 Portsmouth 0–1 Birmingham City (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-21.json",
+          "id": "2026-27-e1-21-lincoln-norwich",
+          "line": "MW21 Lincoln City 2–2 Norwich City (HT 2–1)"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-west-brom-sheffield-united",
+          "line": "MW22 West Bromwich Albion v Sheffield United: 2026-12-18T20:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-watford-bolton",
+          "line": "MW22 Watford v Bolton Wanderers: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-birmingham-west-ham",
+          "line": "MW22 Birmingham City v West Ham United: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-bristol-city-cardiff",
+          "line": "MW22 Bristol City v Cardiff City: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-millwall-charlton",
+          "line": "MW22 Millwall v Charlton Athletic: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-swansea-preston",
+          "line": "MW22 Swansea City v Preston North End: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-southampton-blackburn",
+          "line": "MW22 Southampton v Blackburn Rovers: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-burnley-stoke",
+          "line": "MW22 Burnley v Stoke City: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-derby-lincoln",
+          "line": "MW22 Derby County v Lincoln City: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-middlesbrough-portsmouth",
+          "line": "MW22 Middlesbrough v Portsmouth: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-norwich-wolves",
+          "line": "MW22 Norwich City v Wolverhampton Wanderers: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "championship",
+          "file": "data/2026-27/championship/mw-22.json",
+          "id": "2026-27-e1-22-wrexham-qpr",
+          "line": "MW22 Wrexham v Queens Park Rangers: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-leicester-sheffield-wednesday",
+          "line": "MW19 Leicester City 2–0 Sheffield Wednesday (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-burton-reading",
+          "line": "MW19 Burton Albion 2–5 Reading (HT 1–3)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-stevenage-stockport",
+          "line": "MW19 Stevenage 1–1 Stockport County (HT 0–1)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-huddersfield-leyton-orient",
+          "line": "MW19 Huddersfield Town 1–0 Leyton Orient (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-oxford-blackpool",
+          "line": "MW19 Oxford United 3–1 Blackpool (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-bradford-afc-wimbledon",
+          "line": "MW19 Bradford City 2–1 AFC Wimbledon (HT 1–0)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-mk-dons-cambridge",
+          "line": "MW19 Milton Keynes Dons 4–1 Cambridge United (HT 0–1)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-peterborough-barnsley",
+          "line": "MW19 Peterborough United 0–0 Barnsley (HT 0–0)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-doncaster-bromley",
+          "line": "MW19 Doncaster Rovers 1–1 Bromley (HT 1–1)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-luton-wigan",
+          "line": "MW19 Luton Town 1–3 Wigan Athletic (HT 1–2)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-mansfield-wycombe",
+          "line": "MW19 Mansfield Town 0–1 Wycombe Wanderers (HT 0–1)"
+        },
+        {
+          "kind": "result",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-19.json",
+          "id": "2026-27-e2-19-notts-county-plymouth",
+          "line": "MW19 Notts County 1–0 Plymouth Argyle (HT 0–0)"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-cambridge-stevenage",
+          "line": "MW20 Cambridge United v Stevenage: 2026-12-18T19:45:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-sheffield-wednesday-luton",
+          "line": "MW20 Sheffield Wednesday v Luton Town: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-barnsley-huddersfield",
+          "line": "MW20 Barnsley v Huddersfield Town: 2026-12-19T12:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-reading-leicester",
+          "line": "MW20 Reading v Leicester City: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-wigan-peterborough",
+          "line": "MW20 Wigan Athletic v Peterborough United: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-afc-wimbledon-oxford",
+          "line": "MW20 AFC Wimbledon v Oxford United: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-blackpool-burton",
+          "line": "MW20 Blackpool v Burton Albion: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-plymouth-mansfield",
+          "line": "MW20 Plymouth Argyle v Mansfield Town: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-wycombe-doncaster",
+          "line": "MW20 Wycombe Wanderers v Doncaster Rovers: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-leyton-orient-notts-county",
+          "line": "MW20 Leyton Orient v Notts County: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-bromley-bradford",
+          "line": "MW20 Bromley v Bradford City: 2026-12-19T15:00:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "league-one",
+          "file": "data/2026-27/league-one/mw-20.json",
+          "id": "2026-27-e2-20-stockport-mk-dons",
+          "line": "MW20 Stockport County v Milton Keynes Dons: 2026-12-19T15:00:00.000Z"
+        }
+      ],
+      "halfTimesAdded": {
+        "premier-league": 0,
+        "championship": 0,
+        "league-one": 0
+      },
+      "needsReview": []
+    }
+  ]
+}
