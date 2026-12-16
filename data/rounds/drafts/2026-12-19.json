@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-19",
+  "name": "Lauantaivakio",
+  "sourceUrl": "https://www.veikkaus.fi/fi/vedonlyonti/vakio?kohde=a_100585",
+  "veikkaus": {
+    "drawId": "100585",
+    "listIndex": "1",
+    "closeTime": "2026-12-19T14:58:00.000Z",
+    "capturedAt": "2026-12-16T05:40:32.783Z"
+  },
+  "fixtures": [
+    {
+      "eventId": 0,
+      "eventRef": "104918701",
+      "homeRaw": "Liverpool",
+      "awayRaw": "Tottenham",
+      "home": "liverpool",
+      "away": "tottenham",
+      "poolPopularity": {
+        "1": 57.22,
+        "2": 17.77,
+        "X": 25.01
+      }
+    },
+    {
+      "eventId": 1,
+      "eventRef": "104918697",
+      "homeRaw": "Manchester C",
+      "awayRaw": "Hull",
+      "home": "man-city",
+      "away": "hull",
+      "poolPopularity": {
+        "1": 75.67,
+        "2": 9.87,
+        "X": 14.46
+      }
+    },
+    {
+      "eventId": 2,
+      "eventRef": "104918715",
+      "homeRaw": "Bournemouth",
+      "awayRaw": "Coventry C",
+      "home": "bournemouth",
+      "away": "coventry",
+      "poolPopularity": {
+        "1": 69.58,
+        "2": 14.7,
+        "X": 15.72
+      }
+    },
+    {
+      "eventId": 3,
+      "eventRef": "104918704",
+      "homeRaw": "Leeds U",
+      "awayRaw": "Fulham",
+      "home": "leeds",
+      "away": "fulham",
+      "poolPopularity": {
+        "1": 67.83,
+        "2": 13.27,
+        "X": 18.9
+      }
+    },
+    {
+      "eventId": 4,
+      "eventRef": "104942702",
+      "homeRaw": "Norwich C",
+      "awayRaw": "Wolverhampton",
+      "home": "norwich",
+      "away": "wolves",
+      "poolPopularity": {
+        "1": 24.47,
+        "2": 44.09,
+        "X": 31.45
+      }
+    },
+    {
+      "eventId": 5,
+      "eventRef": "104942696",
+      "homeRaw": "Middlesbrough",
+      "awayRaw": "Portsmouth",
+      "home": "middlesbrough",
+      "away": "portsmouth",
+      "poolPopularity": {
+        "1": 72.38,
+        "2": 12.18,
+        "X": 15.44
+      }
+    },
+    {
+      "eventId": 6,
+      "eventRef": "104942699",
+      "homeRaw": "Southampton",
+      "awayRaw": "Blackburn",
+      "home": "southampton",
+      "away": "blackburn",
+      "poolPopularity": {
+        "1": 55.9,
+        "2": 18.68,
+        "X": 25.41
+      }
+    },
+    {
+      "eventId": 7,
+      "eventRef": "104942674",
+      "homeRaw": "Burnley",
+      "awayRaw": "Stoke",
+      "home": "burnley",
+      "away": "stoke",
+      "poolPopularity": {
+        "1": 28.85,
+        "2": 43.62,
+        "X": 27.53
+      }
+    },
+    {
+      "eventId": 8,
+      "eventRef": "104942767",
+      "homeRaw": "Wrexham",
+      "awayRaw": "QPR",
+      "home": "wrexham",
+      "away": "qpr",
+      "poolPopularity": {
+        "1": 35.45,
+        "2": 33.69,
+        "X": 30.86
+      }
+    },
+    {
+      "eventId": 9,
+      "eventRef": "104942700",
+      "homeRaw": "Derby",
+      "awayRaw": "Lincoln C",
+      "home": "derby",
+      "away": "lincoln",
+      "poolPopularity": {
+        "1": 59.64,
+        "2": 16.78,
+        "X": 23.57
+      }
+    },
+    {
+      "eventId": 10,
+      "eventRef": "104943281",
+      "homeRaw": "Stockport",
+      "awayRaw": "MK Dons",
+      "home": "stockport",
+      "away": "mk-dons",
+      "poolPopularity": {
+        "1": 68.17,
+        "2": 15.08,
+        "X": 16.75
+      }
+    },
+    {
+      "eventId": 11,
+      "eventRef": "104943300",
+      "homeRaw": "AFC Wimbledon",
+      "awayRaw": "Oxford U",
+      "home": "afc-wimbledon",
+      "away": "oxford",
+      "poolPopularity": {
+        "1": 20.55,
+        "2": 53.64,
+        "X": 25.8
+      }
+    },
+    {
+      "eventId": 12,
+      "eventRef": "104943298",
+      "homeRaw": "Reading FC",
+      "awayRaw": "Leicester",
+      "home": "reading",
+      "away": "leicester",
+      "poolPopularity": {
+        "1": 42.1,
+        "2": 28.12,
+        "X": 29.78
+      }
+    }
+  ],
+  "matchIds": []
+}
