@@ -80,8 +80,30 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 29,
+          "2": 42.55,
+          "X": 28.45
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 37,
+          "2": 36,
+          "X": 27
+        },
+        "marks": [
+          "1",
+          "2"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e1-22-derby-lincoln",
@@ -91,8 +113,30 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 52.27,
+          "2": 21.58,
+          "X": 26.16
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 41,
+          "2": 31,
+          "X": 28
+        },
+        "marks": [
+          "1",
+          "2"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e1-22-middlesbrough-portsmouth",
@@ -102,8 +146,29 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 72.81,
+          "2": 10.3,
+          "X": 16.89
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 69,
+          "2": 12,
+          "X": 19
+        },
+        "marks": [
+          "1"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e1-22-norwich-wolves",
@@ -113,8 +178,30 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 25.06,
+          "2": 44.44,
+          "X": 30.5
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 30,
+          "2": 44,
+          "X": 26
+        },
+        "marks": [
+          "1",
+          "2"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e1-22-southampton-blackburn",
@@ -124,8 +211,29 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 64.13,
+          "2": 14.88,
+          "X": 20.99
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 59,
+          "2": 19,
+          "X": 22
+        },
+        "marks": [
+          "1"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e1-22-wrexham-qpr",
@@ -135,8 +243,30 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 42.4,
+          "2": 27.92,
+          "X": 29.69
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 41,
+          "2": 30,
+          "X": 29
+        },
+        "marks": [
+          "1",
+          "2"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     }
   ]
 }

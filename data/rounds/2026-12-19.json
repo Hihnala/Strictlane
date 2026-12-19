@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-19",
+  "name": "Lauantaivakio",
+  "sourceUrl": "https://www.veikkaus.fi/fi/vedonlyonti/vakio?kohde=a_100585",
+  "system": {
+    "type": "8+0",
+    "singles": 5,
+    "doubles": 8,
+    "triples": 0,
+    "rows": 256
+  },
+  "matchIds": [
+    "2026-27-e0-16-liverpool-tottenham",
+    "2026-27-e0-16-man-city-hull",
+    "2026-27-e0-16-bournemouth-coventry",
+    "2026-27-e0-16-leeds-fulham",
+    "2026-27-e1-22-norwich-wolves",
+    "2026-27-e1-22-middlesbrough-portsmouth",
+    "2026-27-e1-22-southampton-blackburn",
+    "2026-27-e1-22-burnley-stoke",
+    "2026-27-e1-22-wrexham-qpr",
+    "2026-27-e1-22-derby-lincoln",
+    "2026-27-e2-20-stockport-mk-dons",
+    "2026-27-e2-20-afc-wimbledon-oxford",
+    "2026-27-e2-20-reading-leicester"
+  ]
+}

@@ -47,8 +47,30 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 21.91,
+          "2": 52.68,
+          "X": 25.41
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 24,
+          "2": 50,
+          "X": 26
+        },
+        "marks": [
+          "X",
+          "2"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e2-20-blackpool-burton",
@@ -102,8 +124,30 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 39.89,
+          "2": 30.71,
+          "X": 29.4
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 38,
+          "2": 37,
+          "X": 25
+        },
+        "marks": [
+          "1",
+          "2"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e2-20-stockport-mk-dons",
@@ -113,8 +157,29 @@
       "status": "pending",
       "score": null,
       "market": null,
-      "pool": null,
-      "forecast": null
+      "pool": {
+        "source": "veikkaus:sport-popularity",
+        "drawId": "100585",
+        "probs": {
+          "1": 62.26,
+          "2": 16.64,
+          "X": 21.1
+        },
+        "capturedAt": "2026-12-19T08:15:36.433Z"
+      },
+      "forecast": {
+        "roundId": "2026-12-19",
+        "probs": {
+          "1": 58,
+          "2": 19,
+          "X": 23
+        },
+        "marks": [
+          "1"
+        ],
+        "capturedAt": "2026-12-19T08:15:35.457Z",
+        "note": "pre-filled from football-data.co.uk odds (BFE, B365, PP, SKB, BW; power method, averaged); marks by the 8+0 coverage rule"
+      }
     },
     {
       "id": "2026-27-e2-20-wigan-peterborough",
