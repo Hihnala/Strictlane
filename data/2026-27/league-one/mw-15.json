@@ -3,7 +3,7 @@
   "league": "league-one",
   "matchweek": 15,
   "matchweekDerived": false,
-  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-07)",
+  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-21)",
   "importedAt": "2026-11-07T07:16:33.295Z",
   "matches": [
     {
@@ -84,7 +84,7 @@
       "home": "luton",
       "away": "cambridge",
       "kickoff": "2027-02-02T19:45:00.000Z",
-      "status": "pending",
+      "status": "postponed",
       "score": null,
       "market": null,
       "pool": null,
