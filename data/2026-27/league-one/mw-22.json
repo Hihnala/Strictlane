@@ -1,0 +1,142 @@
+{
+  "season": "2026-27",
+  "league": "league-one",
+  "matchweek": 22,
+  "matchweekDerived": false,
+  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-21)",
+  "importedAt": "2026-12-21T08:15:58.880Z",
+  "matches": [
+    {
+      "id": "2026-27-e2-22-afc-wimbledon-luton",
+      "home": "afc-wimbledon",
+      "away": "luton",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-barnsley-burton",
+      "home": "barnsley",
+      "away": "burton",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-blackpool-bradford",
+      "home": "blackpool",
+      "away": "bradford",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-bromley-oxford",
+      "home": "bromley",
+      "away": "oxford",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-cambridge-doncaster",
+      "home": "cambridge",
+      "away": "doncaster",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-leyton-orient-leicester",
+      "home": "leyton-orient",
+      "away": "leicester",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-plymouth-mk-dons",
+      "home": "plymouth",
+      "away": "mk-dons",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-sheffield-wednesday-mansfield",
+      "home": "sheffield-wednesday",
+      "away": "mansfield",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-stockport-huddersfield",
+      "home": "stockport",
+      "away": "huddersfield",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-wigan-notts-county",
+      "home": "wigan",
+      "away": "notts-county",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-wycombe-stevenage",
+      "home": "wycombe",
+      "away": "stevenage",
+      "kickoff": "2026-12-29T19:45:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e2-22-reading-peterborough",
+      "home": "reading",
+      "away": "peterborough",
+      "kickoff": "2026-12-29T20:00:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    }
+  ]
+}
