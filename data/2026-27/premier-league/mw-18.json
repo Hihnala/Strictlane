@@ -1,0 +1,120 @@
+{
+  "season": "2026-27",
+  "league": "premier-league",
+  "matchweek": 18,
+  "matchweekDerived": false,
+  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-22)",
+  "importedAt": "2026-12-22T07:21:38.745Z",
+  "matches": [
+    {
+      "id": "2026-27-e0-18-hull-leeds",
+      "home": "hull",
+      "away": "leeds",
+      "kickoff": "2026-12-29T19:30:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-tottenham-brighton",
+      "home": "tottenham",
+      "away": "brighton",
+      "kickoff": "2026-12-29T19:30:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-everton-man-city",
+      "home": "everton",
+      "away": "man-city",
+      "kickoff": "2026-12-29T20:15:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-coventry-brentford",
+      "home": "coventry",
+      "away": "brentford",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-crystal-palace-bournemouth",
+      "home": "crystal-palace",
+      "away": "bournemouth",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-fulham-arsenal",
+      "home": "fulham",
+      "away": "arsenal",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-man-united-sunderland",
+      "home": "man-united",
+      "away": "sunderland",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-newcastle-nottingham-forest",
+      "home": "newcastle",
+      "away": "nottingham-forest",
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-aston-villa-liverpool",
+      "home": "aston-villa",
+      "away": "liverpool",
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    },
+    {
+      "id": "2026-27-e0-18-ipswich-chelsea",
+      "home": "ipswich",
+      "away": "chelsea",
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "status": "pending",
+      "score": null,
+      "market": null,
+      "pool": null,
+      "forecast": null
+    }
+  ]
+}
