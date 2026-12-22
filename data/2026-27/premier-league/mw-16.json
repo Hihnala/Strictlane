@@ -3,7 +3,7 @@
   "league": "premier-league",
   "matchweek": 16,
   "matchweekDerived": false,
-  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-21)",
+  "source": "results, half-time scores, kickoff times and fixtures synced from ballprediction.com (fetched 2026-12-22)",
   "importedAt": "2026-12-15T05:39:54.192Z",
   "matches": [
     {
@@ -259,8 +259,15 @@
       "home": "chelsea",
       "away": "aston-villa",
       "kickoff": "2026-12-21T20:00:00.000Z",
-      "status": "pending",
-      "score": null,
+      "status": "played",
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "halfTime": {
+        "home": 0,
+        "away": 2
+      },
       "market": null,
       "pool": null,
       "forecast": null

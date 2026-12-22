@@ -1,0 +1,100 @@
+{
+  "runs": [
+    {
+      "fetchedAt": "2026-12-22T07:21:38.745Z",
+      "sources": [
+        "https://ballprediction.com/epl/results",
+        "https://ballprediction.com/epl/fixtures",
+        "https://ballprediction.com/efl/results",
+        "https://ballprediction.com/efl/fixtures",
+        "https://ballprediction.com/elo/results",
+        "https://ballprediction.com/elo/fixtures"
+      ],
+      "changes": [
+        {
+          "kind": "result",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-16.json",
+          "id": "2026-27-e0-16-chelsea-aston-villa",
+          "line": "MW16 Chelsea 0–2 Aston Villa (HT 0–2)"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-tottenham-brighton",
+          "line": "MW18 Tottenham Hotspur v Brighton & Hove Albion: 2026-12-29T19:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-hull-leeds",
+          "line": "MW18 Hull City v Leeds United: 2026-12-29T19:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-everton-man-city",
+          "line": "MW18 Everton v Manchester City: 2026-12-29T20:15:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-man-united-sunderland",
+          "line": "MW18 Manchester United v Sunderland: 2026-12-30T19:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-newcastle-nottingham-forest",
+          "line": "MW18 Newcastle United v Nottingham Forest: 2026-12-30T19:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-fulham-arsenal",
+          "line": "MW18 Fulham v Arsenal: 2026-12-30T19:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-crystal-palace-bournemouth",
+          "line": "MW18 Crystal Palace v AFC Bournemouth: 2026-12-30T19:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-coventry-brentford",
+          "line": "MW18 Coventry City v Brentford: 2026-12-30T19:30:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-ipswich-chelsea",
+          "line": "MW18 Ipswich Town v Chelsea: 2026-12-30T20:15:00.000Z"
+        },
+        {
+          "kind": "added",
+          "league": "premier-league",
+          "file": "data/2026-27/premier-league/mw-18.json",
+          "id": "2026-27-e0-18-aston-villa-liverpool",
+          "line": "MW18 Aston Villa v Liverpool: 2026-12-30T20:15:00.000Z"
+        }
+      ],
+      "halfTimesAdded": {
+        "premier-league": 0,
+        "championship": 0,
+        "league-one": 0
+      },
+      "needsReview": []
+    }
+  ]
+}
