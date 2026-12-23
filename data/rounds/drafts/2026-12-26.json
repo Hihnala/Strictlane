@@ -1,0 +1,183 @@
+{
+  "id": "2026-12-26",
+  "name": "Lauantaivakio",
+  "sourceUrl": "https://www.veikkaus.fi/fi/vedonlyonti/vakio?kohde=a_100586",
+  "veikkaus": {
+    "drawId": "100586",
+    "listIndex": "1",
+    "closeTime": "2026-12-26T14:58:00.000Z",
+    "capturedAt": "2026-12-23T16:08:58.084Z"
+  },
+  "fixtures": [
+    {
+      "eventId": 0,
+      "eventRef": "104918726",
+      "homeRaw": "Newcastle U",
+      "awayRaw": "Manchester C",
+      "home": "newcastle",
+      "away": "man-city",
+      "poolPopularity": {
+        "1": 25.44,
+        "2": 48.59,
+        "X": 25.97
+      }
+    },
+    {
+      "eventId": 1,
+      "eventRef": "104918733",
+      "homeRaw": "Hull",
+      "awayRaw": "Liverpool",
+      "home": "hull",
+      "away": "liverpool",
+      "poolPopularity": {
+        "1": 21.42,
+        "2": 52.27,
+        "X": 26.31
+      }
+    },
+    {
+      "eventId": 2,
+      "eventRef": "104918736",
+      "homeRaw": "Fulham",
+      "awayRaw": "Brighton",
+      "home": "fulham",
+      "away": "brighton",
+      "poolPopularity": {
+        "1": 19.77,
+        "2": 55.73,
+        "X": 24.5
+      }
+    },
+    {
+      "eventId": 3,
+      "eventRef": "104918728",
+      "homeRaw": "Ipswich T",
+      "awayRaw": "Brentford",
+      "home": "ipswich",
+      "away": "brentford",
+      "poolPopularity": {
+        "1": 16.27,
+        "2": 64.26,
+        "X": 19.47
+      }
+    },
+    {
+      "eventId": 4,
+      "eventRef": "104918720",
+      "homeRaw": "Tottenham",
+      "awayRaw": "Bournemouth",
+      "home": "tottenham",
+      "away": "bournemouth",
+      "poolPopularity": {
+        "1": 52.01,
+        "2": 21.4,
+        "X": 26.6
+      }
+    },
+    {
+      "eventId": 5,
+      "eventRef": "104918738",
+      "homeRaw": "Everton",
+      "awayRaw": "Sunderland",
+      "home": "everton",
+      "away": "sunderland",
+      "poolPopularity": {
+        "1": 60.54,
+        "2": 15.96,
+        "X": 23.5
+      }
+    },
+    {
+      "eventId": 6,
+      "eventRef": "104942773",
+      "homeRaw": "Wolverhampton",
+      "awayRaw": "Swansea",
+      "home": "wolves",
+      "away": "swansea",
+      "poolPopularity": {
+        "1": 68.87,
+        "2": 11.93,
+        "X": 19.2
+      }
+    },
+    {
+      "eventId": 7,
+      "eventRef": "104942766",
+      "homeRaw": "Stoke",
+      "awayRaw": "Wrexham",
+      "home": "stoke",
+      "away": "wrexham",
+      "poolPopularity": {
+        "1": 63.69,
+        "2": 14.99,
+        "X": 21.32
+      }
+    },
+    {
+      "eventId": 8,
+      "eventRef": "104942763",
+      "homeRaw": "Lincoln C",
+      "awayRaw": "West Bromwich",
+      "home": "lincoln",
+      "away": "west-brom",
+      "poolPopularity": {
+        "1": 15.3,
+        "2": 64.11,
+        "X": 20.59
+      }
+    },
+    {
+      "eventId": 9,
+      "eventRef": "104942768",
+      "homeRaw": "Charlton",
+      "awayRaw": "Southampton",
+      "home": "charlton",
+      "away": "southampton",
+      "poolPopularity": {
+        "1": 22.78,
+        "2": 50.08,
+        "X": 27.14
+      }
+    },
+    {
+      "eventId": 10,
+      "eventRef": "104942776",
+      "homeRaw": "Blackburn",
+      "awayRaw": "Birmingham",
+      "home": "blackburn",
+      "away": "birmingham",
+      "poolPopularity": {
+        "1": 32.74,
+        "2": 36.07,
+        "X": 31.18
+      }
+    },
+    {
+      "eventId": 11,
+      "eventRef": "104942781",
+      "homeRaw": "QPR",
+      "awayRaw": "Bristol C",
+      "home": "qpr",
+      "away": "bristol-city",
+      "poolPopularity": {
+        "1": 71.81,
+        "2": 11.07,
+        "X": 17.12
+      }
+    },
+    {
+      "eventId": 12,
+      "eventRef": "104942779",
+      "homeRaw": "West Ham",
+      "awayRaw": "Norwich C",
+      "home": "west-ham",
+      "away": "norwich",
+      "poolPopularity": {
+        "1": 58.64,
+        "2": 16.3,
+        "X": 25.06
+      }
+    }
+  ],
+  "matchIds": []
+}
