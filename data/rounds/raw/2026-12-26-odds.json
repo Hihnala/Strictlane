@@ -1,0 +1,1052 @@
+{
+  "runs": [
+    {
+      "capturedAt": "2026-12-26T07:19:29.882Z",
+      "odds": {
+        "source": "https://football-data.co.uk/fixtures.csv",
+        "lastModified": "2026-12-24T14:45:11.000Z",
+        "books": [
+          "BFE",
+          "B365",
+          "PP",
+          "SKB",
+          "BW"
+        ],
+        "rows": [
+          {
+            "position": 0,
+            "matchId": "2026-27-e0-17-newcastle-man-city",
+            "cells": {
+              "Div": "E0",
+              "Date": "26/12/2026",
+              "Time": "20:00",
+              "HomeTeam": "Newcastle",
+              "AwayTeam": "Man City",
+              "Referee": "S Attwell",
+              "B365H": "3.9",
+              "B365D": "3.9",
+              "B365A": "1.85",
+              "BFDH": "3.75",
+              "BFDD": "4",
+              "BFDA": "1.83",
+              "BVH": "3.7",
+              "BVD": "3.9",
+              "BVA": "1.83",
+              "BWH": "3.75",
+              "BWD": "4",
+              "BWA": "1.85",
+              "PPH": "3.8",
+              "PPD": "4",
+              "PPA": "1.8",
+              "SKBH": "3.8",
+              "SKBD": "3.9",
+              "SKBA": "1.8",
+              "MaxH": "3.9",
+              "MaxD": "4.1",
+              "MaxA": "1.88",
+              "AvgH": "3.72",
+              "AvgD": "3.94",
+              "AvgA": "1.84",
+              "BFEH": "4",
+              "BFED": "4.2",
+              "BFEA": "1.92",
+              "B365>2.5": "1.53",
+              "B365<2.5": "2.5",
+              "Max>2.5": "1.54",
+              "Max<2.5": "2.55",
+              "Avg>2.5": "1.51",
+              "Avg<2.5": "2.48",
+              "BFE>2.5": "1.59",
+              "BFE<2.5": "2.64",
+              "AHh": "0.5",
+              "B365AHH": "2",
+              "B365AHA": "1.85",
+              "MaxAHH": "2",
+              "MaxAHA": "1.85",
+              "AvgAHH": "1.92",
+              "AvgAHA": "1.8",
+              "BFEAHH": "2.07",
+              "BFEAHA": "1.92"
+            }
+          },
+          {
+            "position": 1,
+            "matchId": "2026-27-e0-17-hull-liverpool",
+            "cells": {
+              "Div": "E0",
+              "Date": "26/12/2026",
+              "Time": "17:30",
+              "HomeTeam": "Hull",
+              "AwayTeam": "Liverpool",
+              "Referee": "D England",
+              "B365H": "5.5",
+              "B365D": "4.5",
+              "B365A": "1.57",
+              "BFDH": "5.5",
+              "BFDD": "4.5",
+              "BFDA": "1.53",
+              "BVH": "5.5",
+              "BVD": "4.33",
+              "BVA": "1.5",
+              "BWH": "5.25",
+              "BWD": "4.5",
+              "BWA": "1.55",
+              "PPH": "5.5",
+              "PPD": "4.4",
+              "PPA": "1.5",
+              "SKBH": "5.5",
+              "SKBD": "4.33",
+              "SKBA": "1.53",
+              "MaxH": "5.9",
+              "MaxD": "4.5",
+              "MaxA": "1.57",
+              "AvgH": "5.44",
+              "AvgD": "4.42",
+              "AvgA": "1.52",
+              "BFEH": "6.2",
+              "BFED": "4.6",
+              "BFEA": "1.59",
+              "B365>2.5": "1.57",
+              "B365<2.5": "2.38",
+              "Max>2.5": "1.58",
+              "Max<2.5": "2.4",
+              "Avg>2.5": "1.55",
+              "Avg<2.5": "2.36",
+              "BFE>2.5": "1.63",
+              "BFE<2.5": "2.5",
+              "AHh": "1",
+              "B365AHH": "1.98",
+              "B365AHA": "1.88",
+              "MaxAHH": "1.98",
+              "MaxAHA": "1.88",
+              "AvgAHH": "1.91",
+              "AvgAHA": "1.84",
+              "BFEAHH": "2.01",
+              "BFEAHA": "1.95"
+            }
+          },
+          {
+            "position": 2,
+            "matchId": "2026-27-e0-17-fulham-brighton",
+            "cells": {
+              "Div": "E0",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Fulham",
+              "AwayTeam": "Brighton",
+              "Referee": "T Kirk",
+              "B365H": "3.9",
+              "B365D": "3.7",
+              "B365A": "1.91",
+              "BFDH": "3.75",
+              "BFDD": "3.75",
+              "BFDA": "1.9",
+              "BVH": "3.8",
+              "BVD": "3.6",
+              "BVA": "1.87",
+              "BWH": "3.9",
+              "BWD": "3.6",
+              "BWA": "1.9",
+              "PPH": "4",
+              "PPD": "3.6",
+              "PPA": "1.85",
+              "SKBH": "4",
+              "SKBD": "3.6",
+              "SKBA": "1.83",
+              "MaxH": "4",
+              "MaxD": "3.75",
+              "MaxA": "1.93",
+              "AvgH": "3.88",
+              "AvgD": "3.62",
+              "AvgA": "1.88",
+              "BFEH": "4.3",
+              "BFED": "3.85",
+              "BFEA": "1.93",
+              "B365>2.5": "1.8",
+              "B365<2.5": "2",
+              "Max>2.5": "1.8",
+              "Max<2.5": "2.02",
+              "Avg>2.5": "1.76",
+              "Avg<2.5": "1.99",
+              "BFE>2.5": "1.89",
+              "BFE<2.5": "2.08",
+              "AHh": "0.5",
+              "B365AHH": "1.98",
+              "B365AHA": "1.88",
+              "MaxAHH": "1.98",
+              "MaxAHA": "1.88",
+              "AvgAHH": "1.89",
+              "AvgAHA": "1.83",
+              "BFEAHH": "2.06",
+              "BFEAHA": "1.93"
+            }
+          },
+          {
+            "position": 3,
+            "matchId": "2026-27-e0-17-ipswich-brentford",
+            "cells": {
+              "Div": "E0",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Ipswich",
+              "AwayTeam": "Brentford",
+              "Referee": "C Pawson",
+              "B365H": "4.75",
+              "B365D": "4.1",
+              "B365A": "1.65",
+              "BFDH": "4.6",
+              "BFDD": "4",
+              "BFDA": "1.7",
+              "BVH": "4.5",
+              "BVD": "4",
+              "BVA": "1.67",
+              "BWH": "4.4",
+              "BWD": "4.2",
+              "BWA": "1.7",
+              "PPH": "4.5",
+              "PPD": "4",
+              "PPA": "1.67",
+              "SKBH": "4.5",
+              "SKBD": "4",
+              "SKBA": "1.67",
+              "MaxH": "4.75",
+              "MaxD": "4.25",
+              "MaxA": "1.72",
+              "AvgH": "4.47",
+              "AvgD": "4.08",
+              "AvgA": "1.68",
+              "BFEH": "5",
+              "BFED": "4.4",
+              "BFEA": "1.73",
+              "B365>2.5": "1.62",
+              "B365<2.5": "2.3",
+              "Max>2.5": "1.62",
+              "Max<2.5": "2.3",
+              "Avg>2.5": "1.58",
+              "Avg<2.5": "2.27",
+              "BFE>2.5": "1.66",
+              "BFE<2.5": "2.48",
+              "AHh": "0.75",
+              "B365AHH": "2",
+              "B365AHA": "1.85",
+              "MaxAHH": "2",
+              "MaxAHA": "1.85",
+              "AvgAHH": "1.91",
+              "AvgAHA": "1.83",
+              "BFEAHH": "2.06",
+              "BFEAHA": "1.91"
+            }
+          },
+          {
+            "position": 4,
+            "matchId": "2026-27-e0-17-tottenham-bournemouth",
+            "cells": {
+              "Div": "E0",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Tottenham",
+              "AwayTeam": "Bournemouth",
+              "Referee": "S Barrott",
+              "B365H": "2.25",
+              "B365D": "3.6",
+              "B365A": "3",
+              "BFDH": "2.25",
+              "BFDD": "3.5",
+              "BFDA": "3.1",
+              "BVH": "2.2",
+              "BVD": "3.5",
+              "BVA": "3",
+              "BWH": "2.2",
+              "BWD": "3.5",
+              "BWA": "3",
+              "PPH": "2.2",
+              "PPD": "3.4",
+              "PPA": "3",
+              "SKBH": "2.2",
+              "SKBD": "3.4",
+              "SKBA": "3",
+              "MaxH": "2.3",
+              "MaxD": "3.6",
+              "MaxA": "3.2",
+              "AvgH": "2.22",
+              "AvgD": "3.5",
+              "AvgA": "3.02",
+              "BFEH": "2.34",
+              "BFED": "3.65",
+              "BFEA": "3.3",
+              "B365>2.5": "1.73",
+              "B365<2.5": "2.1",
+              "Max>2.5": "1.73",
+              "Max<2.5": "2.1",
+              "Avg>2.5": "1.71",
+              "Avg<2.5": "2.06",
+              "BFE>2.5": "1.79",
+              "BFE<2.5": "2.2",
+              "AHh": "-0.25",
+              "B365AHH": "1.98",
+              "B365AHA": "1.88",
+              "MaxAHH": "1.98",
+              "MaxAHA": "1.88",
+              "AvgAHH": "1.9",
+              "AvgAHA": "1.84",
+              "BFEAHH": "2.02",
+              "BFEAHA": "1.96"
+            }
+          },
+          {
+            "position": 5,
+            "matchId": "2026-27-e0-17-everton-sunderland",
+            "cells": {
+              "Div": "E0",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Everton",
+              "AwayTeam": "Sunderland",
+              "Referee": "T Harrington",
+              "B365H": "1.85",
+              "B365D": "3.5",
+              "B365A": "4.33",
+              "BFDH": "1.9",
+              "BFDD": "3.4",
+              "BFDA": "4.33",
+              "BVH": "1.83",
+              "BVD": "3.4",
+              "BVA": "4.2",
+              "BWH": "1.85",
+              "BWD": "3.5",
+              "BWA": "4.33",
+              "PPH": "1.85",
+              "PPD": "3.4",
+              "PPA": "4.33",
+              "SKBH": "1.85",
+              "SKBD": "3.3",
+              "SKBA": "4.33",
+              "MaxH": "1.9",
+              "MaxD": "3.55",
+              "MaxA": "4.6",
+              "AvgH": "1.85",
+              "AvgD": "3.43",
+              "AvgA": "4.3",
+              "BFEH": "1.93",
+              "BFED": "3.6",
+              "BFEA": "4.8",
+              "B365>2.5": "2.1",
+              "B365<2.5": "1.73",
+              "Max>2.5": "2.1",
+              "Max<2.5": "1.73",
+              "Avg>2.5": "2.08",
+              "Avg<2.5": "1.69",
+              "BFE>2.5": "2.24",
+              "BFE<2.5": "1.78",
+              "AHh": "-0.5",
+              "B365AHH": "1.88",
+              "B365AHA": "1.98",
+              "MaxAHH": "1.88",
+              "MaxAHA": "1.98",
+              "AvgAHH": "1.81",
+              "AvgAHA": "1.92",
+              "BFEAHH": "1.93",
+              "BFEAHA": "2.06"
+            }
+          },
+          {
+            "position": 6,
+            "matchId": "2026-27-e1-23-wolves-swansea",
+            "cells": {
+              "Div": "E1",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Wolves",
+              "AwayTeam": "Swansea",
+              "Referee": "L Smith",
+              "B365H": "1.55",
+              "B365D": "4",
+              "B365A": "6",
+              "BFDH": "1.5",
+              "BFDD": "4",
+              "BFDA": "5.5",
+              "BVH": "1.5",
+              "BVD": "4.1",
+              "BVA": "5.5",
+              "BWH": "1.53",
+              "BWD": "4.4",
+              "BWA": "5.75",
+              "PPH": "1.5",
+              "PPD": "4.33",
+              "PPA": "5.5",
+              "SKBH": "1.53",
+              "SKBD": "4.33",
+              "SKBA": "5.5",
+              "MaxH": "1.55",
+              "MaxD": "4.45",
+              "MaxA": "6.25",
+              "AvgH": "1.52",
+              "AvgD": "4.26",
+              "AvgA": "5.63",
+              "BFEH": "1.59",
+              "BFED": "4.4",
+              "BFEA": "6.6",
+              "B365>2.5": "1.67",
+              "B365<2.5": "2.2",
+              "Max>2.5": "1.67",
+              "Max<2.5": "2.2",
+              "Avg>2.5": "1.64",
+              "Avg<2.5": "2.17",
+              "BFE>2.5": "1.71",
+              "BFE<2.5": "2.28",
+              "AHh": "-1",
+              "B365AHH": "1.93",
+              "B365AHA": "1.93",
+              "MaxAHH": "1.93",
+              "MaxAHA": "1.93",
+              "AvgAHH": "1.85",
+              "AvgAHA": "1.9",
+              "BFEAHH": "1.94",
+              "BFEAHA": "2"
+            }
+          },
+          {
+            "position": 7,
+            "matchId": "2026-27-e1-23-stoke-wrexham",
+            "cells": {
+              "Div": "E1",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Stoke",
+              "AwayTeam": "Wrexham",
+              "Referee": "D Webb",
+              "B365H": "2.2",
+              "B365D": "3.1",
+              "B365A": "3.5",
+              "BFDH": "2.2",
+              "BFDD": "3",
+              "BFDA": "3.3",
+              "BVH": "2.15",
+              "BVD": "3",
+              "BVA": "3.4",
+              "BWH": "2.25",
+              "BWD": "3.1",
+              "BWA": "3.5",
+              "PPH": "2.2",
+              "PPD": "3",
+              "PPA": "3.4",
+              "SKBH": "2.25",
+              "SKBD": "3",
+              "SKBA": "3.4",
+              "MaxH": "2.28",
+              "MaxD": "3.15",
+              "MaxA": "3.5",
+              "AvgH": "2.23",
+              "AvgD": "3.04",
+              "AvgA": "3.43",
+              "BFEH": "2.32",
+              "BFED": "3.2",
+              "BFEA": "3.7",
+              "B365>2.5": "2.63",
+              "B365<2.5": "1.5",
+              "Max>2.5": "2.63",
+              "Max<2.5": "1.53",
+              "Avg>2.5": "2.46",
+              "Avg<2.5": "1.51",
+              "BFE>2.5": "2.56",
+              "BFE<2.5": "1.59",
+              "AHh": "-0.25",
+              "B365AHH": "1.88",
+              "B365AHA": "1.98",
+              "MaxAHH": "1.88",
+              "MaxAHA": "1.98",
+              "AvgAHH": "1.85",
+              "AvgAHA": "1.89",
+              "BFEAHH": "1.96",
+              "BFEAHA": "2.02"
+            }
+          },
+          {
+            "position": 8,
+            "matchId": "2026-27-e1-23-lincoln-west-brom",
+            "cells": {
+              "Div": "E1",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Lincoln",
+              "AwayTeam": "West Brom",
+              "Referee": "W Finnie",
+              "B365H": "4.2",
+              "B365D": "3.3",
+              "B365A": "1.9",
+              "BFDH": "3.75",
+              "BFDD": "3.25",
+              "BFDA": "1.91",
+              "BVH": "3.9",
+              "BVD": "3.25",
+              "BVA": "1.9",
+              "BWH": "3.9",
+              "BWD": "3.4",
+              "BWA": "1.95",
+              "PPH": "4",
+              "PPD": "3.3",
+              "PPA": "1.95",
+              "SKBH": "4",
+              "SKBD": "3.25",
+              "SKBA": "1.95",
+              "MaxH": "4.2",
+              "MaxD": "3.5",
+              "MaxA": "2",
+              "AvgH": "3.92",
+              "AvgD": "3.32",
+              "AvgA": "1.94",
+              "BFEH": "4.4",
+              "BFED": "3.45",
+              "BFEA": "2.04",
+              "B365>2.5": "2.2",
+              "B365<2.5": "1.67",
+              "Max>2.5": "2.2",
+              "Max<2.5": "1.7",
+              "Avg>2.5": "2.14",
+              "Avg<2.5": "1.65",
+              "BFE>2.5": "2.28",
+              "BFE<2.5": "1.73",
+              "AHh": "0.5",
+              "B365AHH": "1.9",
+              "B365AHA": "1.95",
+              "MaxAHH": "1.9",
+              "MaxAHA": "1.95",
+              "AvgAHH": "1.82",
+              "AvgAHA": "1.9",
+              "BFEAHH": "1.94",
+              "BFEAHA": "2.04"
+            }
+          },
+          {
+            "position": 9,
+            "matchId": "2026-27-e1-23-charlton-southampton",
+            "cells": {
+              "Div": "E1",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Charlton",
+              "AwayTeam": "Southampton",
+              "Referee": "E Bell",
+              "B365H": "3.75",
+              "B365D": "3.6",
+              "B365A": "1.91",
+              "BFDH": "3.6",
+              "BFDD": "3.6",
+              "BFDA": "1.83",
+              "BVH": "3.7",
+              "BVD": "3.6",
+              "BVA": "1.85",
+              "BWH": "3.7",
+              "BWD": "3.75",
+              "BWA": "1.93",
+              "PPH": "3.75",
+              "PPD": "3.8",
+              "PPA": "1.87",
+              "SKBH": "3.6",
+              "SKBD": "3.75",
+              "SKBA": "1.85",
+              "MaxH": "3.8",
+              "MaxD": "3.85",
+              "MaxA": "1.95",
+              "AvgH": "3.66",
+              "AvgD": "3.72",
+              "AvgA": "1.89",
+              "BFEH": "3.95",
+              "BFED": "4",
+              "BFEA": "1.95",
+              "B365>2.5": "1.73",
+              "B365<2.5": "2.1",
+              "Max>2.5": "1.73",
+              "Max<2.5": "2.2",
+              "Avg>2.5": "1.67",
+              "Avg<2.5": "2.13",
+              "BFE>2.5": "1.75",
+              "BFE<2.5": "2.24",
+              "AHh": "0.5",
+              "B365AHH": "1.95",
+              "B365AHA": "1.9",
+              "MaxAHH": "1.95",
+              "MaxAHA": "1.93",
+              "AvgAHH": "1.86",
+              "AvgAHA": "1.86",
+              "BFEAHH": "2.02",
+              "BFEAHA": "1.95"
+            }
+          },
+          {
+            "position": 10,
+            "matchId": "2026-27-e1-23-blackburn-birmingham",
+            "cells": {
+              "Div": "E1",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "Blackburn",
+              "AwayTeam": "Birmingham",
+              "Referee": "M Corlett",
+              "B365H": "3.6",
+              "B365D": "3.5",
+              "B365A": "2",
+              "BFDH": "3.3",
+              "BFDD": "3.4",
+              "BFDA": "2",
+              "BVH": "3.3",
+              "BVD": "3.4",
+              "BVA": "2.05",
+              "BWH": "3.4",
+              "BWD": "3.6",
+              "BWA": "2.05",
+              "PPH": "3.4",
+              "PPD": "3.6",
+              "PPA": "2",
+              "SKBH": "3.4",
+              "SKBD": "3.5",
+              "SKBA": "2.05",
+              "MaxH": "3.6",
+              "MaxD": "3.65",
+              "MaxA": "2.08",
+              "AvgH": "3.4",
+              "AvgD": "3.52",
+              "AvgA": "2.04",
+              "BFEH": "3.65",
+              "BFED": "3.75",
+              "BFEA": "2.14",
+              "B365>2.5": "1.8",
+              "B365<2.5": "2",
+              "Max>2.5": "1.8",
+              "Max<2.5": "2",
+              "Avg>2.5": "1.77",
+              "Avg<2.5": "1.96",
+              "BFE>2.5": "1.86",
+              "BFE<2.5": "2.1",
+              "AHh": "0.5",
+              "B365AHH": "1.8",
+              "B365AHA": "2.05",
+              "MaxAHH": "1.8",
+              "MaxAHA": "2.05",
+              "AvgAHH": "1.75",
+              "AvgAHA": "2",
+              "BFEAHH": "1.86",
+              "BFEAHA": "2.14"
+            }
+          },
+          {
+            "position": 11,
+            "matchId": "2026-27-e1-23-qpr-bristol-city",
+            "cells": {
+              "Div": "E1",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "QPR",
+              "AwayTeam": "Bristol City",
+              "Referee": "G Ward",
+              "B365H": "1.67",
+              "B365D": "3.8",
+              "B365A": "5",
+              "BFDH": "1.67",
+              "BFDD": "3.75",
+              "BFDA": "4.5",
+              "BVH": "1.65",
+              "BVD": "3.8",
+              "BVA": "4.5",
+              "BWH": "1.68",
+              "BWD": "4",
+              "BWA": "4.6",
+              "PPH": "1.67",
+              "PPD": "4",
+              "PPA": "4.5",
+              "SKBH": "1.67",
+              "SKBD": "3.9",
+              "SKBA": "4.6",
+              "MaxH": "1.68",
+              "MaxD": "4.1",
+              "MaxA": "5",
+              "AvgH": "1.66",
+              "AvgD": "3.94",
+              "AvgA": "4.67",
+              "BFEH": "1.73",
+              "BFED": "4.1",
+              "BFEA": "5.1",
+              "B365>2.5": "1.73",
+              "B365<2.5": "2.1",
+              "Max>2.5": "1.73",
+              "Max<2.5": "2.12",
+              "Avg>2.5": "1.68",
+              "Avg<2.5": "2.1",
+              "BFE>2.5": "1.76",
+              "BFE<2.5": "2.22",
+              "AHh": "-0.75",
+              "B365AHH": "1.88",
+              "B365AHA": "1.98",
+              "MaxAHH": "1.88",
+              "MaxAHA": "1.98",
+              "AvgAHH": "1.82",
+              "AvgAHA": "1.92",
+              "BFEAHH": "1.91",
+              "BFEAHA": "2.03"
+            }
+          },
+          {
+            "position": 12,
+            "matchId": "2026-27-e1-23-west-ham-norwich",
+            "cells": {
+              "Div": "E1",
+              "Date": "26/12/2026",
+              "Time": "15:00",
+              "HomeTeam": "West Ham",
+              "AwayTeam": "Norwich",
+              "Referee": "R Ricardo",
+              "B365H": "1.73",
+              "B365D": "4.1",
+              "B365A": "4.33",
+              "BFDH": "1.7",
+              "BFDD": "3.75",
+              "BFDA": "4.2",
+              "BVH": "1.67",
+              "BVD": "3.9",
+              "BVA": "4.33",
+              "BWH": "1.71",
+              "BWD": "4",
+              "BWA": "4.5",
+              "PPH": "1.7",
+              "PPD": "3.8",
+              "PPA": "4.5",
+              "SKBH": "1.7",
+              "SKBD": "3.8",
+              "SKBA": "4.5",
+              "MaxH": "1.73",
+              "MaxD": "4.1",
+              "MaxA": "4.6",
+              "AvgH": "1.7",
+              "AvgD": "3.95",
+              "AvgA": "4.35",
+              "BFEH": "1.78",
+              "BFED": "4.2",
+              "BFEA": "4.7",
+              "B365>2.5": "1.62",
+              "B365<2.5": "2.3",
+              "Max>2.5": "1.62",
+              "Max<2.5": "2.35",
+              "Avg>2.5": "1.58",
+              "Avg<2.5": "2.28",
+              "BFE>2.5": "1.63",
+              "BFE<2.5": "2.44",
+              "AHh": "-0.75",
+              "B365AHH": "1.93",
+              "B365AHA": "1.93",
+              "MaxAHH": "1.93",
+              "MaxAHA": "1.93",
+              "AvgAHH": "1.88",
+              "AvgAHA": "1.86",
+              "BFEAHH": "1.97",
+              "BFEAHA": "1.97"
+            }
+          }
+        ]
+      },
+      "pool": {
+        "source": "https://www.veikkaus.fi/api/sport-popularity/v1/games/SPORT/draws/100586/popularity",
+        "capturedAt": "2026-12-26T07:19:31.238Z",
+        "reply": {
+          "exchange": 19326200,
+          "timestamp": 1798269571238,
+          "resultPopularities": [
+            {
+              "awdPercentage": 2488,
+              "eventId": 0,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 2381
+            },
+            {
+              "awdPercentage": 2510,
+              "eventId": 0,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2454
+            },
+            {
+              "awdPercentage": 5002,
+              "eventId": 0,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 5165
+            },
+            {
+              "awdPercentage": 2180,
+              "eventId": 1,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 1718
+            },
+            {
+              "awdPercentage": 2525,
+              "eventId": 1,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2266
+            },
+            {
+              "awdPercentage": 5295,
+              "eventId": 1,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 6016
+            },
+            {
+              "awdPercentage": 2021,
+              "eventId": 2,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 1980
+            },
+            {
+              "awdPercentage": 2481,
+              "eventId": 2,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2511
+            },
+            {
+              "awdPercentage": 5498,
+              "eventId": 2,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 5510
+            },
+            {
+              "awdPercentage": 1635,
+              "eventId": 3,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 1586
+            },
+            {
+              "awdPercentage": 1883,
+              "eventId": 3,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 1941
+            },
+            {
+              "awdPercentage": 6483,
+              "eventId": 3,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 6473
+            },
+            {
+              "awdPercentage": 4906,
+              "eventId": 4,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 4781
+            },
+            {
+              "awdPercentage": 2746,
+              "eventId": 4,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2728
+            },
+            {
+              "awdPercentage": 2349,
+              "eventId": 4,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 2490
+            },
+            {
+              "awdPercentage": 5738,
+              "eventId": 5,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 5601
+            },
+            {
+              "awdPercentage": 2580,
+              "eventId": 5,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2653
+            },
+            {
+              "awdPercentage": 1683,
+              "eventId": 5,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 1745
+            },
+            {
+              "awdPercentage": 6640,
+              "eventId": 6,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 6907
+            },
+            {
+              "awdPercentage": 2019,
+              "eventId": 6,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 1880
+            },
+            {
+              "awdPercentage": 1341,
+              "eventId": 6,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 1212
+            },
+            {
+              "eventId": 7,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 5320
+            },
+            {
+              "eventId": 7,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2649
+            },
+            {
+              "eventId": 7,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 2031
+            },
+            {
+              "eventId": 8,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 1846
+            },
+            {
+              "eventId": 8,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2355
+            },
+            {
+              "eventId": 8,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 5800
+            },
+            {
+              "eventId": 9,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 2218
+            },
+            {
+              "eventId": 9,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2552
+            },
+            {
+              "eventId": 9,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 5230
+            },
+            {
+              "eventId": 10,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 2954
+            },
+            {
+              "eventId": 10,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2883
+            },
+            {
+              "eventId": 10,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 4162
+            },
+            {
+              "eventId": 11,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 6655
+            },
+            {
+              "eventId": 11,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 1941
+            },
+            {
+              "eventId": 11,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 1404
+            },
+            {
+              "eventId": 12,
+              "outcomes": [
+                "1"
+              ],
+              "percentage": 6001
+            },
+            {
+              "eventId": 12,
+              "outcomes": [
+                "X"
+              ],
+              "percentage": 2323
+            },
+            {
+              "eventId": 12,
+              "outcomes": [
+                "2"
+              ],
+              "percentage": 1676
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
