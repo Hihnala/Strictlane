@@ -102,7 +102,8 @@ interface SiteResult {
 
 type SiteState =
   | { kind: "played"; ft: Score }
-  | { kind: "scheduled"; kickoff: string }
+  /** `tbd`: the site lists the match but not its time; `kickoff` is the round's date at PLACEHOLDER_TIME */
+  | { kind: "scheduled"; kickoff: string; tbd?: true }
   | { kind: "postponed" };
 
 interface SiteFixture {
@@ -202,7 +203,8 @@ function parseRoundHeader(h: string, startYear: number, where: string) {
 /**
  * /fixtures: the whole season as tables headed "Saturday 10 October - Round 6".
  * The middle cell of each row is the full-time score, a `data-iso` UTC kickoff,
- * or a red "Postp.". Played rows carry no kickoff time.
+ * a red "Postp.", or "TBD" (scheduled, kickoff time not set yet). Played rows
+ * carry no kickoff time.
  */
 function parseFixtures(html: string, where: string, startYear: number): SiteFixture[] {
   const out: SiteFixture[] = [];
@@ -229,6 +231,8 @@ function parseFixtures(html: string, where: string, startYear: number): SiteFixt
       state = { kind: "played", ft: { home: Number(score[1]), away: Number(score[2]) } };
     } else if (/postp/i.test(text(mid))) {
       state = { kind: "postponed" };
+    } else if (text(mid).trim().toUpperCase() === "TBD") {
+      state = { kind: "scheduled", kickoff: `${header.date}${PLACEHOLDER_TIME}`, tbd: true };
     } else {
       throw markupChanged(where, body);
     }
@@ -516,14 +520,17 @@ async function syncLeague(
           continue;
         }
         if (m.status === "pending" && m.kickoff === st.kickoff) continue;
+        // time not set on the site: keep what we have unless the date itself moved
+        if (st.tbd && m.status === "pending" && day(m.kickoff) === s.date) continue;
         const blocked = kickoffBlocked(m, st.kickoff);
         if (blocked) {
           review.push(blocked);
           continue;
         }
         week.data.matches[index] = { ...m, status: "pending", kickoff: st.kickoff };
-        if (m.status === "postponed") note("rescheduled", week, m.id, `${what}: rescheduled to ${st.kickoff}`);
-        else note("kickoff", week, m.id, `${what}: kickoff ${m.kickoff} → ${st.kickoff}`);
+        const to = st.tbd ? `${s.date} (time TBD)` : st.kickoff;
+        if (m.status === "postponed") note("rescheduled", week, m.id, `${what}: rescheduled to ${to}`);
+        else note("kickoff", week, m.id, `${what}: kickoff ${m.kickoff} → ${to}`);
       } else {
         if (m.status === "played") review.push(`${what}: played here, "Postp." on the site — left as is`);
         else if (m.status === "pending") {
@@ -588,7 +595,7 @@ async function syncLeague(
     week.data.matches.push(added);
     repo.set(k, { week, index: week.data.matches.length - 1 });
     const detail =
-      st.kind === "played" ? `${fmt(st.ft)} (HT ${fmt(s.ht!)}), ${s.date}` : st.kind === "scheduled" ? st.kickoff : `postponed (${s.date})`;
+      st.kind === "played" ? `${fmt(st.ft)} (HT ${fmt(s.ht!)}), ${s.date}` : st.kind === "scheduled" ? (st.tbd ? `${s.date} (time TBD)` : st.kickoff) : `postponed (${s.date})`;
     note("added", week, id, `${label(s.home, s.away)}: ${detail}`);
   }
 
